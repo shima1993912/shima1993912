@@ -1,16 +1,39 @@
-## Hi there 👋
+ About Me
 
-<!--
-**shima1993912/shima1993912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Shima Rahimi.
 
-Here are some ideas to get you started:
+I'm a Frontend Developer who enjoys building websites and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have learned HTML, CSS, Bootstrap, and JavaScript, and I'm currently learning PHP and Laravel.
+
+I like creating real projects and improving my skills step by step.
+
+
+💻 Tech Stack
+
+- HTML
+- CSS
+- Bootstrap
+- JavaScript
+- PHP
+- Laravel (Learning)
+
+
+🚀 Projects
+
+☕ Luna Cafe Website
+
+A responsive Persian cafe website built with HTML, CSS, Bootstrap, and JavaScript.
+
+Live Demo:
+https://shima1993912.github.io/luna-cafe/
+
+
+🌐 Socials
+
+...
+
+
+📚 Learning Journey
+
+I'm continuously learning web development and building projects to improve my skills.
